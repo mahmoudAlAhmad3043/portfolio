@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import aboutMeImg from 'src/images/development-about.jpg'
 import { useIsMobile } from 'src/utils/index'
 
-export default function AboutMe() {
+export default function AboutMe({lang}) {
     const screenFalg = useIsMobile(768)
     const downloadCV = () => {
         const link = document.createElement('a');
@@ -18,30 +18,30 @@ export default function AboutMe() {
                 <div className={(screenFalg ? 'flex-column' : 'flex-row') + ' d-flex my-1 cards-container'}>
                     <img src={aboutMeImg} className={screenFalg ? 'about-me-img-mobile' : 'about-me-img-pc'} alt='about image'/>
                     <div className='p-3'>
-                        <div className='about-title fs-3'>ABOUT ME</div>
-                        <div className='blue-title fs-5 mt-3'>Hello! I'm Mahmoud Alahmad</div>
+                        <div className='about-title fs-3'>{lang.about_1}</div>
+                        <div className='blue-title fs-5 mt-3'>{lang.about_2}</div>
                         <p className='p-about-card mt-3'>
-                            I'm a passionate Software Engineer focused on building innovative, scalable web solutions. With expertise in React, TypeScript, and Node.js, I create applications that balance performance, functionality, and user experience. I'm also passionate about AI and machine learning, constantly exploring new technologies and best practices to build clean, maintainable software.
+                            {lang.about_3}
                         </p>
-                        <div className='blue-title fs-5 mt-3'>Education & Background</div>
+                        <div className='blue-title fs-5 mt-3'>{lang.about_4}</div>
                         <ul className='education-list p-0'>
                             <li>
-                                <div className='date'>2023 - Present</div>
-                                <div className='title'>Front End Development Experience</div>
-                                <div className='desc'>Dubai</div>
+                                <div className='date'>{lang.about_5}</div>
+                                <div className='title'>{lang.about_6}</div>
+                                <div className='desc'>{lang.about_7}</div>
                             </li>
                             <li>
-                                <div className='date'>2022</div>
-                                <div className='title'>Supervised Machine Learning Certificate - Regression and Classification</div>
-                                <div className='desc'>Stanford Online</div>
+                                <div className='date'>{lang.about_8}</div>
+                                <div className='title'>{lang.about_9}</div>
+                                <div className='desc'>{lang.about_10}</div>
                             </li>
                             <li>
-                                <div className='date'>2019 - 2023</div>
-                                <div className='title'>Bachelor's in Computer Engineering</div>
-                                <div className='desc'>University of Aleppo, Syria</div>
+                                <div className='date'>{lang.about_11}</div>
+                                <div className='title'>{lang.about_12}</div>
+                                <div className='desc'>{lang.about_13}</div>
                             </li>
                         </ul>
-                        <button onClick={() => downloadCV()} className='mt-2 download-cv-btn'>Download C.V</button>
+                        <button onClick={() => downloadCV()} className='mt-2 download-cv-btn'>{lang.about_14}</button>
                     </div>
                 </div>
             </div>

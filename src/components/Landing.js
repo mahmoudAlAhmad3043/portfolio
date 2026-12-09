@@ -4,10 +4,8 @@ import linkedinIcon from 'src/images/linkedin.png'
 import githubIcon from 'src/images/github2.png'
 import emailIcon  from 'src/images/email.png'
 import downArowIcon from 'src/images/downArow.png'
-import { useSelector } from "react-redux";
 
-export default function Landing() {
-  const lang = useSelector(state => state.language)
+export default function Landing({lang}) {
   return (
     <div className='landing-section d-flex  justify-content-between' id="/home">
         <div className='w-100 d-flex landing-glass-cover'>

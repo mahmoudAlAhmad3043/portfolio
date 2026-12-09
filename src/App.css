@@ -36,3 +36,9 @@
     transform: rotate(360deg);
   }
 }
+
+.change-lang-btn {
+  z-index: 100;
+  right: 1em;
+  bottom: 1em;
+}

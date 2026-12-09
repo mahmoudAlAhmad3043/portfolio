@@ -16,8 +16,8 @@ export function useIsMobile(selectedWidth) {
   return isMobile;
 }
 
-export function sendEmail(data) {
-  emailjs
+export async function sendEmail(data) {
+  return emailjs
     .sendForm(
       'service_c9xd22k',
       'template_b1d7wwi',
@@ -26,12 +26,12 @@ export function sendEmail(data) {
         publicKey: 'H9Vyz8vRsVSFb4j_H',
       }
     )
-    .then(
-      () => {
-        console.log('Email sent successfully');
-      },
-      (error) => {
-        console.error('Failed:', error);
-      }
-    );
+    // .then(
+    //   () => {
+    //     console.log('Email sent successfully');
+    //   },
+    //   (error) => {
+    //     console.error('Failed:', error);
+    //   }
+    // );
 } 

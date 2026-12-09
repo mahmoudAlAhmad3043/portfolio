@@ -6,45 +6,45 @@ import skill5 from "src/images/architechture.png"
 import skill6 from "src/images/creative-thinking.png"
 import { useIsMobile } from 'src/utils/index'
 
-export default function Skills() {
+export default function Skills({lang}) {
   const t = !useIsMobile(768)
   const arr = [
     {
-      title: "Programming",
-      description: "JavaScript, TypeScript, Java, HTML, CSS",
+      title: lang.skills_1,
+      description: lang.skills_2,
       icon: skill1
     },
     {
-      title: "Backend & Database",
-      description: "Node.js, Express.js, MySQL, MongoDB",
+      title: lang.skills_3,
+      description: lang.skills_4,
       icon: skill2
     },
     {
-      title: "Frameworks & Libraries",
-      description: "React, Vue.js, React Native, Bootstrap, Tailwind CSS",
+      title: lang.skills_5,
+      description: lang.skills_6,
       icon: skill3
     },
     {
-      title: "Tools & Version Control",
-      description: "VS Code, Figma, Postman, Git, GitHub",
+      title: lang.skills_7,
+      description: lang.skills_8,
       icon: skill4
     },
     {
-      title: "Software Engineering",
-      description: "OOP, Algorithms, Data Structures, ERD, UML",
+      title: lang.skills_9,
+      description: lang.skills_10,
       icon: skill5
     },
     {
-      title: "Soft Skills",
-      description: "Problem Solving, Teamwork, Communication, Adaptability, Time Management",
+      title: lang.skills_11,
+      description: lang.skills_12,
       icon: skill6
     }
   ];
   return (
     <div className="bg-skills" id="/skills">
       <div className="container w-100 d-flex flex-column align-items-center py-2">
-        <div className="skills-title fs-3">My Skills</div>
-        <p className="skills-p my-3 text-center">My technical toolkit for building responsive, scalable, and user-friendly web applications</p>
+        <div className="skills-title fs-3">{lang.skills_13}</div>
+        <p className="skills-p my-3 text-center">{lang.skills_14}</p>
         <div className="d-flex mt-4 w-100 flex-wrap skills-container">
           {arr.map((value, index) => (
             t ? 
